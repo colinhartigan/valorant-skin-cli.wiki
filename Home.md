@@ -2,3 +2,9 @@
 
 ## Welcome to the VALORANT-skin-cli wiki!
 Here you'll find information about general usage in addition to more specific use cases and syntax.
+
+## Table of Contents
+- [Home](#home)
+- [Setup](#setup)
+- [The Command Line Interface](#the-command-line-interface)
+- [Commands](#commands)
