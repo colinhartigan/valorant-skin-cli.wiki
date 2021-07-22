@@ -7,7 +7,7 @@
 | `loadout` | print the current loadout |
 | `set [weapon] [skin] (level) (chroma)` | set a specific weapon's skin, level, and chroma |
 | `config` | change app settings | 
-| `reset` | reset your loaded skin collection |
+| `reset` | reset the program, including your config and loaded skin data/preferences |
 | `reload` | restart the program |
 | `exit` | exit the program |
 
